@@ -15,8 +15,9 @@ void Ball::setRandomDirection() {
   // If the random number is 0, set the velocity to -1, otherwise set it to 1.
   velocityX = direction(randomEngine) == 0 ? -1 : 1;
   velocityY = direction(randomEngine) == 0 ? -1 : 1;
-}
+} 
 
+// Updates the ball's position and handles collisions with the boundaries.
 void Ball::update() {
   // Update the ball's position based on its current velocity.
   x += velocityX;
